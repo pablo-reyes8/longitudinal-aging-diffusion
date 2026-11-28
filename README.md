@@ -13,7 +13,7 @@ CFG prevent the numeric age signal from being eclipsed by the CLIP prompt.
 
 > Status: research pipeline. Data loading, model adaptation, numerical loss,
 > mixed-precision training, checkpointing, direct inference, and deterministic
-> DDIM inversion are implemented and covered by offline tests. Model weights
+> Model weights
 > and private face data are never included.
 
 ## Why longitudinal supervision?
