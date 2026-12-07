@@ -242,7 +242,6 @@ python tests/run_data_pipeline_validation.py /path/to/dataset_root
 python tests/run_face_aging_model_validation.py /path/to/dataset_root
 python tests/run_face_aging_loss_validation.py /path/to/dataset_root
 python tests/run_training_pipeline_validation.py /path/to/dataset_root
-python tests/run_inference_pipeline_validation.py
 ```
 
 The suite uses architecture-compatible doubles and independent mathematical

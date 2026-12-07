@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "longitudinal-face-aging"
 version = "0.2.0"
-description = "Supervised longitudinal face-aging with Stable Diffusion 1.5 and LoRA."
+description = "Supervised longitudinal face-aging with Stable Diffusion 1.5 and DoRA."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
