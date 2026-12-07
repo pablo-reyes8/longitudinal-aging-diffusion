@@ -58,5 +58,7 @@ output/comparsing/*
 output/abliations
 output/comparsing_metrics
 output/inference_gender
-drafts 
-
+drafts   
+output/strengths_sensitivity
+!output/strengths_sensitivity/*.csv
+!output/strengths_sensitivity/*.png
